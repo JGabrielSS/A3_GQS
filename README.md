@@ -1,3 +1,3 @@
 #  A3_GQS
 
-Add instructions for project developers here.
+Projeto desenvolvido pelos alunos: João Gabriel Sousa Silva, Lívia Leal dos Santos, Igor Alves Regis
